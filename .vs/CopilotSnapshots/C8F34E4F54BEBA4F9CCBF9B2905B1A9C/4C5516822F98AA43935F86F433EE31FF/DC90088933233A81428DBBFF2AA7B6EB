@@ -1,0 +1,312 @@
+﻿using System;
+using System.Collections.ObjectModel;
+using System.ComponentModel;
+using System.Linq;
+using System.Runtime.CompilerServices;
+using System.Text.RegularExpressions;
+using System.Threading.Tasks;
+using System.Windows;
+using System.Windows.Media.Imaging;
+using WpfApp3.Models;
+using WpfApp3.Services.Interfaces; // Quan trọng: Dùng Interface
+
+namespace WpfApp3.ViewModels
+{
+    public class ClipboardViewModel : INotifyPropertyChanged
+    {
+        // THAY ĐỔI: Chỉ phụ thuộc vào Interface
+        private readonly IPersistenceService _persistenceService;
+        private readonly IOcrService _ocrService;
+        private readonly IActionService _actionService;
+        private readonly IUrlSafetyService _urlSafetyService;
+
+        public event PropertyChangedEventHandler? PropertyChanged;
+
+        private ObservableCollection<ClipboardItem> _clipboardHistory;
+        public ObservableCollection<ClipboardItem> ClipboardHistory
+        {
+            get { return _clipboardHistory; }
+            set { _clipboardHistory = value; OnPropertyChanged(); ApplyFilter(); }
+        }
+
+        private ObservableCollection<ClipboardItem> _filteredClipboardHistory;
+        public ObservableCollection<ClipboardItem> FilteredClipboardHistory
+        {
+            get { return _filteredClipboardHistory; }
+            set { _filteredClipboardHistory = value; OnPropertyChanged(); }
+        }
+
+        private string _searchText;
+        public string SearchText
+        {
+            get { return _searchText; }
+            set 
+            { 
+                _searchText = value; 
+                OnPropertyChanged(); 
+                ApplyFilter();
+            }
+        }
+
+        private bool _isUpdatingFromApp = false;
+
+        // THAY ĐỔI: Constructor nhận vào Interface
+        public ClipboardViewModel(
+            IPersistenceService persistenceService,
+            IOcrService ocrService,
+            IActionService actionService,
+            IUrlSafetyService urlSafetyService)
+        {
+            _persistenceService = persistenceService;
+            _ocrService = ocrService;
+            _actionService = actionService;
+
+            ClipboardHistory = new ObservableCollection<ClipboardItem>();
+            FilteredClipboardHistory = new ObservableCollection<ClipboardItem>();
+            _urlSafetyService = urlSafetyService;
+        }
+
+        public void LoadHistory()
+        {
+            ClipboardHistory = _persistenceService.LoadHistory();
+            HandleClipboardUpdate(); // Kiểm tra clipboard khi vừa tải
+        }
+
+        public void SaveHistory()
+        {
+            _persistenceService.SaveHistory(ClipboardHistory);
+        }
+
+        public void HandleClipboardUpdate()
+        {
+            if (_isUpdatingFromApp) return;
+
+            try
+            {
+                if (Clipboard.ContainsText())
+                {
+                    AddToHistory(Clipboard.GetText());
+                }
+                else if (Clipboard.ContainsImage())
+                {
+                    var img = Clipboard.GetImage();
+                    if (img != null)
+                    {
+                        AddToHistory(img);
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"Error reading clipboard: {ex.Message}");
+            }
+        }
+
+        public void SetClipboardFromItem(ClipboardItem item)
+        {
+            if (item == null || item.Type == ItemType.Image) return;
+
+            try
+            {
+                _isUpdatingFromApp = true;
+                Clipboard.SetText(item.Content);
+            }
+            catch (Exception ex) { Console.WriteLine($"Error setting clipboard: {ex.Message}"); }
+            finally
+            {
+                _isUpdatingFromApp = false;
+            }
+        }
+
+        public void HandleActionClick(ClipboardItem item)
+        {
+            _actionService.ExecuteAction(item);
+        }
+
+        public void HandleCopyImageClick(ClipboardItem item)
+        {
+            if (item?.ImageContent == null) return;
+
+            try
+            {
+                _isUpdatingFromApp = true;
+                Clipboard.SetImage(item.ImageContent);
+            }
+            catch (Exception ex) { Console.WriteLine($"Error copying image: {ex.Message}"); }
+            finally
+            {
+                _isUpdatingFromApp = false;
+            }
+        }
+
+        public void DeleteItem(ClipboardItem item)
+        {
+            if (item == null) return;
+
+            ClipboardHistory.Remove(item);
+            ApplyFilter();
+        }
+
+        public void ClearAllHistory()
+        {
+            ClipboardHistory.Clear();
+            ApplyFilter();
+        }
+
+        public async Task<string> HandleSmartCopyClick(ClipboardItem item)
+        {
+            if (item == null || item.Type != ItemType.Image) return null;
+
+            bool isOcrDone = !string.IsNullOrEmpty(item.OcrText)
+               && !item.OcrText.StartsWith("Đang")
+               && !item.OcrText.StartsWith("Lỗi");
+
+            if (isOcrDone)
+            {
+                SetClipboardFromOcrText(item.OcrText);
+                return "Đã copy text OCR.";
+            }
+
+            string ocrResult = await _ocrService.GetOcrTextAsync(item);
+
+            if (!string.IsNullOrEmpty(ocrResult) && !ocrResult.StartsWith("Lỗi"))
+            {
+                SetClipboardFromOcrText(ocrResult);
+                return "Đã OCR và copy text.";
+            }
+            return ocrResult;
+        }
+
+        private void SetClipboardFromOcrText(string text)
+        {
+            try
+            {
+                _isUpdatingFromApp = true;
+                Clipboard.SetText(text);
+            }
+            catch (Exception ex) { Console.WriteLine($"Error copying OCR text: {ex.Message}"); }
+            finally
+            {
+                _isUpdatingFromApp = false;
+            }
+        }
+
+        private void AddToHistory(string text)
+        {
+            if (string.IsNullOrEmpty(text)) return;
+            if (ClipboardHistory.Count > 0 && ClipboardHistory[0].Content == text) return;
+
+            var newItem = new ClipboardItem
+            {
+                Content = text,
+                Type = DetectContentType(text)
+            };
+            if (newItem.Type == ItemType.Url)
+            {
+                _ = CheckUrlSafetyAndUpdateItem(newItem); 
+            }
+
+            ClipboardHistory.Insert(0, newItem);
+            TrimHistory();
+            ApplyFilter();
+        }
+
+        private void AddToHistory(BitmapSource image)
+        {
+            if (image == null) return;
+
+            var newItem = new ClipboardItem
+            {
+                Content = "[Image data]",
+                ImageContent = image,
+                Type = ItemType.Image
+            };
+
+            ClipboardHistory.Insert(0, newItem);
+            TrimHistory();
+            ApplyFilter();
+        }
+
+        private void TrimHistory()
+        {
+            while (ClipboardHistory.Count > 50)
+            {
+                ClipboardHistory.RemoveAt(ClipboardHistory.Count - 1);
+            }
+        }
+
+        private void ApplyFilter()
+        {
+            if (string.IsNullOrWhiteSpace(SearchText))
+            {
+                FilteredClipboardHistory = new ObservableCollection<ClipboardItem>(ClipboardHistory);
+            }
+            else
+            {
+                var searchLower = SearchText.ToLower();
+                var filtered = ClipboardHistory.Where(item =>
+                {
+                    // Tìm trong Content
+                    if (item.Content != null && item.Content.ToLower().Contains(searchLower))
+                        return true;
+
+                    // Tìm trong OcrText
+                    if (item.OcrText != null && item.OcrText.ToLower().Contains(searchLower))
+                        return true;
+
+                    // Tìm theo Type
+                    if (item.Type.ToString().ToLower().Contains(searchLower))
+                        return true;
+
+                    return false;
+                }).ToList();
+
+                FilteredClipboardHistory = new ObservableCollection<ClipboardItem>(filtered);
+            }
+        }
+
+        private ItemType DetectContentType(string text)
+        {
+            text = text.Trim();
+            if (text.StartsWith("http://") || text.StartsWith("https://"))
+            {
+                return ItemType.Url;
+            }
+            else if (Regex.IsMatch(text, @"^[\w-\.]+@([\w-]+\.)+[\w-]{2,4}$"))
+            {
+                return ItemType.Email;
+            }
+            else
+            {
+                return ItemType.Text;
+            }
+        }
+
+        protected void OnPropertyChanged([CallerMemberName] string name = null)
+        {
+            PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(name));
+        }
+
+
+        private async Task CheckUrlSafetyAndUpdateItem(ClipboardItem item)
+        {
+            if (item == null || item.Type != ItemType.Url) return;
+
+            // Gán trạng thái Checking (UI sẽ cập nhật)
+            item.UrlSafetyStatus = SafetyStatus.Checking;
+            try
+            {
+                // Gọi service và chờ kết quả
+                SafetyStatus result = await _urlSafetyService.CheckUrlAsync(item);
+                // Service đã tự cập nhật item, nhưng chúng ta có thể gán lại cho chắc
+                item.UrlSafetyStatus = result;
+            }
+            catch (Exception ex)
+            {
+                // Xử lý lỗi nếu service ném ra exception
+                Console.WriteLine($"Error checking URL safety: {ex.Message}");
+                item.UrlSafetyStatus = SafetyStatus.Error;
+            }
+        }
+    }
+}

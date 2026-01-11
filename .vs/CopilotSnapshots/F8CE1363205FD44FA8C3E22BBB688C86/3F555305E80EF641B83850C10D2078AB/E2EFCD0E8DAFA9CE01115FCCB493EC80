@@ -1,0 +1,68 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Collections.ObjectModel;
+using System.IO;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Text.Json;
+using WpfApp3.Models;
+using WpfApp3.Services.Interfaces;
+
+namespace WpfApp3.Services
+{
+    public class PersistenceService : IPersistenceService
+    {
+        private readonly string _historyFilePath = Path.Combine(
+  Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData),
+            "WpfApp3",
+     "clipboard_history.json"
+    );
+
+        public ObservableCollection<ClipboardItem> LoadHistory()
+        {
+        try
+            {
+       if (File.Exists(_historyFilePath))
+         {
+      var json = File.ReadAllText(_historyFilePath);
+ var items = JsonSerializer.Deserialize<List<ClipboardItem>>(json);
+      return items != null ? new ObservableCollection<ClipboardItem>(items) : new ObservableCollection<ClipboardItem>();
+          }
+    }
+ catch (Exception ex)
+   {
+        System.Diagnostics.Debug.WriteLine($"Error loading history: {ex.Message}");
+            }
+
+    return new ObservableCollection<ClipboardItem>();
+        }
+
+        public void SaveHistory(ObservableCollection<ClipboardItem> history)
+   {
+  try
+     {
+         var directory = Path.GetDirectoryName(_historyFilePath);
+       if (!Directory.Exists(directory))
+          {
+       Directory.CreateDirectory(directory!);
+         }
+
+       var textOnlyHistory = history
+        .Where(item => item.Type != ItemType.Image)
+       .ToList();
+
+      var json = JsonSerializer.Serialize(textOnlyHistory, new JsonSerializerOptions
+           {
+                    WriteIndented = true
+      });
+
+         File.WriteAllText(_historyFilePath, json);
+     }
+            catch (Exception ex)
+ {
+        System.Diagnostics.Debug.WriteLine($"Error saving history: {ex.Message}");
+  }
+        }
+    }
+}

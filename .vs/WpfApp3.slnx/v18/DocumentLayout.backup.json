@@ -1,0 +1,291 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DotNet\\WpfApp3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{74EBC3AB-531E-2275-406A-473CA0F32339}|WpfApp3\\WpfApp3.csproj|d:\\dotnet\\wpfapp3\\wpfapp3\\viewmodels\\clipboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74EBC3AB-531E-2275-406A-473CA0F32339}|WpfApp3\\WpfApp3.csproj|solutionrelative:wpfapp3\\viewmodels\\clipboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74EBC3AB-531E-2275-406A-473CA0F32339}|WpfApp3\\WpfApp3.csproj|d:\\dotnet\\wpfapp3\\wpfapp3\\services\\urlsafetyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74EBC3AB-531E-2275-406A-473CA0F32339}|WpfApp3\\WpfApp3.csproj|solutionrelative:wpfapp3\\services\\urlsafetyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74EBC3AB-531E-2275-406A-473CA0F32339}|WpfApp3\\WpfApp3.csproj|d:\\dotnet\\wpfapp3\\wpfapp3\\services\\ocrservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74EBC3AB-531E-2275-406A-473CA0F32339}|WpfApp3\\WpfApp3.csproj|solutionrelative:wpfapp3\\services\\ocrservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74EBC3AB-531E-2275-406A-473CA0F32339}|WpfApp3\\WpfApp3.csproj|d:\\dotnet\\wpfapp3\\wpfapp3\\services\\interfaces\\iocrservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74EBC3AB-531E-2275-406A-473CA0F32339}|WpfApp3\\WpfApp3.csproj|solutionrelative:wpfapp3\\services\\interfaces\\iocrservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74EBC3AB-531E-2275-406A-473CA0F32339}|WpfApp3\\WpfApp3.csproj|d:\\dotnet\\wpfapp3\\wpfapp3\\models\\clipboarditem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74EBC3AB-531E-2275-406A-473CA0F32339}|WpfApp3\\WpfApp3.csproj|solutionrelative:wpfapp3\\models\\clipboarditem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74EBC3AB-531E-2275-406A-473CA0F32339}|WpfApp3\\WpfApp3.csproj|d:\\dotnet\\wpfapp3\\wpfapp3\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{74EBC3AB-531E-2275-406A-473CA0F32339}|WpfApp3\\WpfApp3.csproj|solutionrelative:wpfapp3\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74EBC3AB-531E-2275-406A-473CA0F32339}|WpfApp3\\WpfApp3.csproj|d:\\dotnet\\wpfapp3\\wpfapp3\\services\\persistenceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74EBC3AB-531E-2275-406A-473CA0F32339}|WpfApp3\\WpfApp3.csproj|solutionrelative:wpfapp3\\services\\persistenceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74EBC3AB-531E-2275-406A-473CA0F32339}|WpfApp3\\WpfApp3.csproj|d:\\dotnet\\wpfapp3\\wpfapp3\\services\\clipboardmonitorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74EBC3AB-531E-2275-406A-473CA0F32339}|WpfApp3\\WpfApp3.csproj|solutionrelative:wpfapp3\\services\\clipboardmonitorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74EBC3AB-531E-2275-406A-473CA0F32339}|WpfApp3\\WpfApp3.csproj|d:\\dotnet\\wpfapp3\\wpfapp3\\services\\actionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74EBC3AB-531E-2275-406A-473CA0F32339}|WpfApp3\\WpfApp3.csproj|solutionrelative:wpfapp3\\services\\actionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74EBC3AB-531E-2275-406A-473CA0F32339}|WpfApp3\\WpfApp3.csproj|d:\\dotnet\\wpfapp3\\wpfapp3\\services\\interfaces\\iurlsafetyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74EBC3AB-531E-2275-406A-473CA0F32339}|WpfApp3\\WpfApp3.csproj|solutionrelative:wpfapp3\\services\\interfaces\\iurlsafetyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74EBC3AB-531E-2275-406A-473CA0F32339}|WpfApp3\\WpfApp3.csproj|d:\\dotnet\\wpfapp3\\wpfapp3\\services\\interfaces\\ipersistenceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74EBC3AB-531E-2275-406A-473CA0F32339}|WpfApp3\\WpfApp3.csproj|solutionrelative:wpfapp3\\services\\interfaces\\ipersistenceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74EBC3AB-531E-2275-406A-473CA0F32339}|WpfApp3\\WpfApp3.csproj|d:\\dotnet\\wpfapp3\\wpfapp3\\services\\interfaces\\iactionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74EBC3AB-531E-2275-406A-473CA0F32339}|WpfApp3\\WpfApp3.csproj|solutionrelative:wpfapp3\\services\\interfaces\\iactionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74EBC3AB-531E-2275-406A-473CA0F32339}|WpfApp3\\WpfApp3.csproj|d:\\dotnet\\wpfapp3\\wpfapp3\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74EBC3AB-531E-2275-406A-473CA0F32339}|WpfApp3\\WpfApp3.csproj|solutionrelative:wpfapp3\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74EBC3AB-531E-2275-406A-473CA0F32339}|WpfApp3\\WpfApp3.csproj|d:\\dotnet\\wpfapp3\\wpfapp3\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74EBC3AB-531E-2275-406A-473CA0F32339}|WpfApp3\\WpfApp3.csproj|solutionrelative:wpfapp3\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74EBC3AB-531E-2275-406A-473CA0F32339}|WpfApp3\\WpfApp3.csproj|d:\\dotnet\\wpfapp3\\wpfapp3\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{74EBC3AB-531E-2275-406A-473CA0F32339}|WpfApp3\\WpfApp3.csproj|solutionrelative:wpfapp3\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74EBC3AB-531E-2275-406A-473CA0F32339}|WpfApp3\\WpfApp3.csproj|d:\\dotnet\\wpfapp3\\wpfapp3\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74EBC3AB-531E-2275-406A-473CA0F32339}|WpfApp3\\WpfApp3.csproj|solutionrelative:wpfapp3\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74EBC3AB-531E-2275-406A-473CA0F32339}|WpfApp3\\WpfApp3.csproj|d:\\dotnet\\wpfapp3\\wpfapp3\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{74EBC3AB-531E-2275-406A-473CA0F32339}|WpfApp3\\WpfApp3.csproj|solutionrelative:wpfapp3\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "D:\\DotNet\\WpfApp3\\WpfApp3\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "WpfApp3\\AssemblyInfo.cs",
+              "ToolTip": "D:\\DotNet\\WpfApp3\\WpfApp3\\AssemblyInfo.cs",
+              "RelativeToolTip": "WpfApp3\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T12:45:05.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\DotNet\\WpfApp3\\WpfApp3\\App.config",
+              "RelativeDocumentMoniker": "WpfApp3\\App.config",
+              "ToolTip": "D:\\DotNet\\WpfApp3\\WpfApp3\\App.config",
+              "RelativeToolTip": "WpfApp3\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-28T02:32:56.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UrlSafetyService.cs",
+              "DocumentMoniker": "D:\\DotNet\\WpfApp3\\WpfApp3\\Services\\UrlSafetyService.cs",
+              "RelativeDocumentMoniker": "WpfApp3\\Services\\UrlSafetyService.cs",
+              "ToolTip": "D:\\DotNet\\WpfApp3\\WpfApp3\\Services\\UrlSafetyService.cs",
+              "RelativeToolTip": "WpfApp3\\Services\\UrlSafetyService.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowD0AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T01:59:51.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IUrlSafetyService.cs",
+              "DocumentMoniker": "D:\\DotNet\\WpfApp3\\WpfApp3\\Services\\Interfaces\\IUrlSafetyService.cs",
+              "RelativeDocumentMoniker": "WpfApp3\\Services\\Interfaces\\IUrlSafetyService.cs",
+              "ToolTip": "D:\\DotNet\\WpfApp3\\WpfApp3\\Services\\Interfaces\\IUrlSafetyService.cs",
+              "RelativeToolTip": "WpfApp3\\Services\\Interfaces\\IUrlSafetyService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T01:45:20.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "D:\\DotNet\\WpfApp3\\WpfApp3\\App.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp3\\App.xaml.cs",
+              "ToolTip": "D:\\DotNet\\WpfApp3\\WpfApp3\\App.xaml.cs",
+              "RelativeToolTip": "WpfApp3\\App.xaml.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowCAAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T13:31:48.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "App.xaml",
+              "DocumentMoniker": "D:\\DotNet\\WpfApp3\\WpfApp3\\App.xaml",
+              "RelativeDocumentMoniker": "WpfApp3\\App.xaml",
+              "ToolTip": "D:\\DotNet\\WpfApp3\\WpfApp3\\App.xaml",
+              "RelativeToolTip": "WpfApp3\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-23T13:26:23.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OcrService.cs",
+              "DocumentMoniker": "D:\\DotNet\\WpfApp3\\WpfApp3\\Services\\OcrService.cs",
+              "RelativeDocumentMoniker": "WpfApp3\\Services\\OcrService.cs",
+              "ToolTip": "D:\\DotNet\\WpfApp3\\WpfApp3\\Services\\OcrService.cs",
+              "RelativeToolTip": "WpfApp3\\Services\\OcrService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T13:16:58.768Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\DotNet\\WpfApp3\\WpfApp3\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "WpfApp3\\MainWindow.xaml",
+              "ToolTip": "D:\\DotNet\\WpfApp3\\WpfApp3\\MainWindow.xaml",
+              "RelativeToolTip": "WpfApp3\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-23T12:45:09.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\DotNet\\WpfApp3\\WpfApp3\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp3\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\DotNet\\WpfApp3\\WpfApp3\\MainWindow.xaml.cs",
+              "RelativeToolTip": "WpfApp3\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T12:45:08.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClipboardViewModel.cs",
+              "DocumentMoniker": "D:\\DotNet\\WpfApp3\\WpfApp3\\ViewModels\\ClipboardViewModel.cs",
+              "RelativeDocumentMoniker": "WpfApp3\\ViewModels\\ClipboardViewModel.cs",
+              "ToolTip": "D:\\DotNet\\WpfApp3\\WpfApp3\\ViewModels\\ClipboardViewModel.cs",
+              "RelativeToolTip": "WpfApp3\\ViewModels\\ClipboardViewModel.cs",
+              "ViewState": "AgIAAGQBAAAAAAAAAAAowCUBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T13:22:08.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ClipboardMonitorService.cs",
+              "DocumentMoniker": "D:\\DotNet\\WpfApp3\\WpfApp3\\Services\\ClipboardMonitorService.cs",
+              "RelativeDocumentMoniker": "WpfApp3\\Services\\ClipboardMonitorService.cs",
+              "ToolTip": "D:\\DotNet\\WpfApp3\\WpfApp3\\Services\\ClipboardMonitorService.cs",
+              "RelativeToolTip": "WpfApp3\\Services\\ClipboardMonitorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T13:17:21.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ActionService.cs",
+              "DocumentMoniker": "D:\\DotNet\\WpfApp3\\WpfApp3\\Services\\ActionService.cs",
+              "RelativeDocumentMoniker": "WpfApp3\\Services\\ActionService.cs",
+              "ToolTip": "D:\\DotNet\\WpfApp3\\WpfApp3\\Services\\ActionService.cs",
+              "RelativeToolTip": "WpfApp3\\Services\\ActionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T13:16:47.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IPersistenceService.cs",
+              "DocumentMoniker": "D:\\DotNet\\WpfApp3\\WpfApp3\\Services\\Interfaces\\IPersistenceService.cs",
+              "RelativeDocumentMoniker": "WpfApp3\\Services\\Interfaces\\IPersistenceService.cs",
+              "ToolTip": "D:\\DotNet\\WpfApp3\\WpfApp3\\Services\\Interfaces\\IPersistenceService.cs",
+              "RelativeToolTip": "WpfApp3\\Services\\Interfaces\\IPersistenceService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T13:14:43.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IOcrService.cs",
+              "DocumentMoniker": "D:\\DotNet\\WpfApp3\\WpfApp3\\Services\\Interfaces\\IOcrService.cs",
+              "RelativeDocumentMoniker": "WpfApp3\\Services\\Interfaces\\IOcrService.cs",
+              "ToolTip": "D:\\DotNet\\WpfApp3\\WpfApp3\\Services\\Interfaces\\IOcrService.cs",
+              "RelativeToolTip": "WpfApp3\\Services\\Interfaces\\IOcrService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T13:14:29.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IActionService.cs",
+              "DocumentMoniker": "D:\\DotNet\\WpfApp3\\WpfApp3\\Services\\Interfaces\\IActionService.cs",
+              "RelativeDocumentMoniker": "WpfApp3\\Services\\Interfaces\\IActionService.cs",
+              "ToolTip": "D:\\DotNet\\WpfApp3\\WpfApp3\\Services\\Interfaces\\IActionService.cs",
+              "RelativeToolTip": "WpfApp3\\Services\\Interfaces\\IActionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T13:14:02.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PersistenceService.cs",
+              "DocumentMoniker": "D:\\DotNet\\WpfApp3\\WpfApp3\\Services\\PersistenceService.cs",
+              "RelativeDocumentMoniker": "WpfApp3\\Services\\PersistenceService.cs",
+              "ToolTip": "D:\\DotNet\\WpfApp3\\WpfApp3\\Services\\PersistenceService.cs",
+              "RelativeToolTip": "WpfApp3\\Services\\PersistenceService.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAowEAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T13:17:08.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ClipboardItem.cs",
+              "DocumentMoniker": "D:\\DotNet\\WpfApp3\\WpfApp3\\Models\\ClipboardItem.cs",
+              "RelativeDocumentMoniker": "WpfApp3\\Models\\ClipboardItem.cs",
+              "ToolTip": "D:\\DotNet\\WpfApp3\\WpfApp3\\Models\\ClipboardItem.cs",
+              "RelativeToolTip": "WpfApp3\\Models\\ClipboardItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T12:45:32.164Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
